@@ -1,4 +1,4 @@
-ARG KEYCLOAK_VERSION=26.5.2
+ARG KEYCLOAK_VERSION=26.7.0
 
 # Stage 1: Build Keycloak theme JAR
 FROM node:20-alpine AS keycloakify_jar_builder

@@ -17,7 +17,7 @@ jobs:
           export PUBLISH=true
           export REGISTRY=test
           export IMAGE_VERSION=latest
-          export KEYCLOAK_VERSION=26.4.7
+          export KEYCLOAK_VERSION=26.7.0
           export ARCH=amd64
           make container-build
 
