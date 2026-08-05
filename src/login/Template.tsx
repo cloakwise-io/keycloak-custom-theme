@@ -116,11 +116,11 @@ export default function Template(props: TemplateProps<KcContext, I18n>) {
                     <div className={kcClsx("kcFormGroupClass")}>
                       <input type="hidden" name="tryAnotherWay" value="on" />
                       <a
-                        href="#"
                         id="try-another-way"
-                        onClick={() => {
+                        className="cursor-pointer hover:underline"
+                        onClick={e => {
+                          e.preventDefault();
                           document.forms["kc-select-try-another-way-form" as never].submit();
-                          return false;
                         }}
                       >
                         {msg("doTryAnotherWay")}
