@@ -6,7 +6,7 @@ IMAGENAME ?= keycloak-custom-theme
 REGISTRY ?= ghcr.io/cloakwise-io
 IMAGE_TAG = $(REGISTRY)/$(IMAGENAME):$(IMAGE_VERSION)
 IMAGE_TAG_LATEST = $(REGISTRY)/$(IMAGENAME):latest
-KEYCLOAK_VERSION ?= 26.4.7
+KEYCLOAK_VERSION ?= 26.7.0
 
 .PHONY: local-build-push
 local-build-push:
